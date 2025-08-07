@@ -1,0 +1,40 @@
+---
+title: "r-exploring"
+format: html
+---
+
+```{r}
+library(GGally)
+library(skimr)
+library(palmerpenguins)
+library(tidyverse)
+```
+```{r}
+names(penguins)
+```
+
+```{r}
+summary(penguins)
+```
+
+```{r}
+skimr:: skim(penguins)
+```
+```{r}
+head(penguins)
+```
+```{r}
+tail(penguins)
+```
+```{r}
+GGally::ggpairs(penguins)
+```
+```{r}
+GGally :: ggpairs(penguins, columns = 3:6, ggplot2::aes(color=species))
+```
+```{r}
+ggplot(penguins, aes(x = flipper_length_mm)) +
+  geom_histogram()
+  
+```
+
